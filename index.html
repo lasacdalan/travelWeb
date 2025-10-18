@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Ad Astra</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header>
+			<h1>AD ASTRA TRAVEL</h1>
+			<p>To the Stars — and Beyond Iceland’s Skies</p>
+		</header>
+
+		<nav>
+			<a href="#">Home</a>
+			<a href="#">Tours</a>
+			<a href="#">Blogs</a>
+			<a href="#">Reviews</a>
+			<a href="#">Contact</a>
+		</nav>
+
+		<div class="container">
+			<aside class="left">
+				<h2>About Our Journey</h2>
+
+				<p><strong>Ad Astra Travel</strong> was founded with a single dream — to help travelers witness one of nature’s most extraordinary spectacles: the Northern Lights. Based in Iceland, our local team of guides, photographers, and storytellers turns every journey into a blend of wonder, comfort, and authenticity.</p>
+
+				<p>We believe travel should feel personal. That’s why our small-group tours are built around your pace — whether that’s quiet nights under the aurora, or stargazing by frozen lagoons. Every moment is designed to bring you closer to Iceland’s wild beauty and the magic of the Arctic night sky.</p>
+
+				<p>Ad Astra Travel is more than a name — it’s a promise to take you *to the stars*. Our goal is to create experiences that stay with you long after you’ve returned home, guided by care, and a deep respect for Iceland’s natural rhythms.</p>
+
+  <!-- FAQ Section -->
+  <div class="faq">
+    <h3>Frequently Asked Questions</h3>
+
+    <div class="faq-item">
+      <button class="faq-question">🌌 When is the best time to see the Northern Lights?</button>
+      <div class="faq-answer">
+        <p>The aurora is most visible from <strong>September to April</strong>, when nights are long and skies are clear. Peak viewing hours are typically between 9 PM and 2 AM.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">❄️ What should I wear during the tours?</button>
+      <div class="faq-answer">
+        <p>Dress in warm layers — including a waterproof jacket, gloves, boots, and thermal base layers. Iceland’s weather can change quickly, so layering is key.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">📸 Do I need special equipment to photograph the lights?</button>
+      <div class="faq-answer">
+        <p>A DSLR or mirrorless camera with manual settings works best. Our guides can help you adjust your exposure and focus for perfect aurora shots — even if it’s your first time!</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">🚌 Are your tours beginner-friendly?</button>
+      <div class="faq-answer">
+        <p>Absolutely! Our trips are ideal for all experience levels. Whether you’re a solo traveler or with family, we ensure comfort, safety, and plenty of time to enjoy each stop.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">💡 Do you guarantee Northern Lights sightings?</button>
+      <div class="faq-answer">
+        <p>While we can’t guarantee the aurora — it’s a natural phenomenon — we monitor real-time forecasts and plan routes for the highest possible chance of success.</p>
+      </div>
+    </div>
+  </div>
+
+	<div class="aurora-facts">
+  <h3>Quick Aurora Facts</h3>
+  <ul>
+    <li>Best months to see the lights: <strong>September – April</strong></li>
+    <li>Best time of night: <strong>10 PM – 1 AM</strong></li>
+    <li>Colors seen: <strong>Green, violet, pink, blue</strong></li>
+    <li>Cause: <strong>Solar wind colliding with Earth's atmosphere</strong></li>
+  </ul>
+</div>
+
+<div class="travel-tips">
+  <h3>Traveler Tips</h3>
+  <ul>
+    <li>Always check the aurora forecast before heading out.</li>
+		<li>Dress warmly in layers, as Icelandic nights can be freezing under clear skies.</li>
+		<li>Keep your camera batteries warm since the cold can drain them faster than you expect.</li>
+		<li>Stay patient, because sometimes the wait makes the moment unforgettable.</li>
+  </ul>
+</div>
+
+
+
+  <p class="muted small-note" style="margin-top:12px;">
+    Still curious? Visit our Contact page or follow our live aurora updates to plan your perfect stargazing night.
+  </p>
+</aside>
+
+
+			<main>
+				<div class="hero">
+					<div class="hero-overlay">
+						<div class="kicker">Ad Astra Per Aspera</div>
+						<h1 class="chase-title">Chase the Northern Lights</h1>
+						<p class="lead">
+							Experience Iceland's magic under the dancing skies.
+						</p>
+						<div class="quote">
+							"Collect memories beneath the aurora — one night will stay with
+							you forever."
+						</div>
+
+						<div class="cta-row">
+							<button class="btn primary">
+								Book Now
+							</button>
+							<button
+								class="btn ghost"
+								onclick="document.getElementById('packages').scrollIntoView({behavior:'smooth'})"
+							>
+								Explore Packages
+							</button>
+						</div>
+					</div>
+				</div>
+
+				<section id="packages" class="section">
+					<h2>Featured Packages</h2>
+					<p class="muted">
+						Handpicked Iceland tours focused on Aurora sightings and nature
+						experiences.
+					</p>
+
+					<div class="grid" id="grid">
+						<!--PACKAGE 1-->
+						<article class="package">
+							<img
+								src="./pictures/packages/package-1.jpg"
+								alt="Thingvellir National Park"
+							/>
+							<div class="pkg-body">
+								<div class="pkg-top">
+									<div>
+										<div class="pkg-title">Thingvellir National Park</div>
+										<div class="meta muted">5 Nights • 6 Days</div>
+									</div>
+									<div class="price">₱125,000</div>
+								</div>
+								<div class="chips">
+									<span class="chip">Spa</span>
+									<span class="chip">Comfort Hotels</span>
+								</div>
+								<div class="pkg-actions">
+									<button class="btn primary" data-open="modal-aurora">
+										View Itinerary
+									</button>
+									<button
+										class="btn ghost"
+										onclick="lightboxOpen(this.closest('.package').querySelector('img'))"
+									>
+										Preview
+									</button>
+								</div>
+							</div>
+						</article>
+
+						<!--PACKAGE 2-->
+						<article class="package">
+							<img
+								src="./pictures/packages/package-2.png"
+								alt="Jökulsárlón Glacier Lagoon"
+							/>
+							<div class="pkg-body">
+								<div class="pkg-top">
+									<div>
+										<div class="pkg-title">Jökulsárlón Glacier Lagoon</div>
+										<div class="meta muted">5 Nights • 6 Days</div>
+									</div>
+									<div class="price">₱125,000</div>
+								</div>
+								<div class="chips">
+									<span class="chip">Spa</span>
+									<span class="chip">Comfort Hotels</span>
+								</div>
+								<div class="pkg-actions">
+									<button class="btn primary" data-open="modal-aurora">
+										View Itinerary
+									</button>
+									<button
+										class="btn ghost"
+										onclick="lightboxOpen(this.closest('.package').querySelector('img'))"
+									>
+										Preview
+									</button>
+								</div>
+							</div>
+						</article>
+
+						<!--PACKAGE 3-->
+						<article class="package">
+							<img
+								src="./pictures/packages/package-3.jpg"
+								alt="Kirkjufell Mountain"
+							/>
+							<div class="pkg-body">
+								<div class="pkg-top">
+									<div>
+										<div class="pkg-title">Kirkjufell Mountain</div>
+										<div class="meta muted">5 Nights • 6 Days</div>
+									</div>
+									<div class="price">₱125,000</div>
+								</div>
+								<div class="chips">
+									<span class="chip">Spa</span>
+									<span class="chip">Comfort Hotels</span>
+								</div>
+								<div class="pkg-actions">
+									<button class="btn primary" data-open="modal-aurora">
+										View Itinerary
+									</button>
+									<button
+										class="btn ghost"
+										onclick="lightboxOpen(this.closest('.package').querySelector('img'))"
+									>
+										Preview
+									</button>
+								</div>
+							</div>
+						</article>
+
+						<!--PACKAGE 4-->
+						<article class="package">
+							<img
+								src="./pictures/packages/package-4.jpg"
+								alt="Akureyri (North Iceland)"
+							/>
+							<div class="pkg-body">
+								<div class="pkg-top">
+									<div>
+										<div class="pkg-title">Akureyri (North Iceland)</div>
+										<div class="meta muted">5 Nights • 6 Days</div>
+									</div>
+									<div class="price">₱125,000</div>
+								</div>
+								<div class="chips">
+									<span class="chip">Spa</span>
+									<span class="chip">Comfort Hotels</span>
+								</div>
+								<div class="pkg-actions">
+									<button class="btn primary" data-open="modal-aurora">
+										View Itinerary
+									</button>
+									<button
+										class="btn ghost"
+										onclick="lightboxOpen(this.closest('.package').querySelector('img'))"
+									>
+										Preview
+									</button>
+								</div>
+							</div>
+						</article>
+
+						<!--PACKAGE 5-->
+						<article class="package">
+							<img
+								src="./pictures/packages/package-5.jpg"
+								alt="Vik í Mýrdal (South Coast)"
+							/>
+							<div class="pkg-body">
+								<div class="pkg-top">
+									<div>
+										<div class="pkg-title">Vik í Mýrdal (South Coast)</div>
+										<div class="meta muted">5 Nights • 6 Days</div>
+									</div>
+									<div class="price">₱125,000</div>
+								</div>
+								<div class="chips">
+									<span class="chip">Spa</span>
+									<span class="chip">Comfort Hotels</span>
+								</div>
+								<div class="pkg-actions">
+									<button class="btn primary" data-open="modal-aurora">
+										View Itinerary
+									</button>
+									<button
+										class="btn ghost"
+										onclick="lightboxOpen(this.closest('.package').querySelector('img'))"
+									>
+										Preview
+									</button>
+								</div>
+							</div>
+						</article>
+
+						<!--PACKAGE 6-->
+						<article class="package">
+							<img
+								src="./pictures/packages/package-6.png"
+								alt="Hella or Hvolsvöllur"
+							/>
+							<div class="pkg-body">
+								<div class="pkg-top">
+									<div>
+										<div class="pkg-title">Hella or Hvolsvöllur</div>
+										<div class="meta muted">5 Nights • 6 Days</div>
+									</div>
+									<div class="price">₱125,000</div>
+								</div>
+								<div class="chips">
+									<span class="chip">Spa</span>
+									<span class="chip">Comfort Hotels</span>
+								</div>
+								<div class="pkg-actions">
+									<button class="btn primary" data-open="modal-aurora">
+										View Itinerary
+									</button>
+									<button
+										class="btn ghost"
+										onclick="lightboxOpen(this.closest('.package').querySelector('img'))"
+									>
+										Preview
+									</button>
+								</div>
+							</div>
+						</article>
+					</div>
+				</section>
+
+				<!-- Modal: View Itinerary -->
+				<div id="modal-aurora" class="modal" aria-hidden="true">
+					<div
+						class="modal-card"
+						role="dialog"
+						aria-modal="true"
+						aria-labelledby="modal-aurora-title"
+					>
+						<div class="modal-header">
+							<h3 id="modal-aurora-title">Aurora Itinerary — Example</h3>
+							<button class="close" data-close aria-label="Close modal">
+								&times;
+							</button>
+						</div>
+						<div class="modal-body">
+							<img
+								src="./pictures/packages/package-1.jpg"
+								alt="Package image"
+							/>
+							<div class="modal-content">
+								<h4>5 Nights • 6 Days — Thingvellir</h4>
+								<ul class="itinerary">
+									<li><strong>Day 1:</strong> Arrival — Reykjavík welcome & orientation</li>
+									<li><strong>Day 2:</strong> Golden Circle, evening aurora chase</li>
+									<li><strong>Day 3:</strong> Glacier walk & ice cave (optional)</li>
+									<li><strong>Day 4:</strong> South Coast highlights, black sand beaches</li>
+									<li><strong>Day 5:</strong> Free day / photography workshop, departure</li>
+								</ul>
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+
+		
+				<div id="lightbox" class="lightbox" aria-hidden="true">
+					<img src="" alt="Preview" />
+				</div>
+			</main>
+
+			<aside class="right">
+				
+				<div class="aurora-forecast card">
+					<h3>Aurora Watch</h3>
+					<p class="muted">Tonight’s activity: <strong id="aw-level">Moderate (KP 3)</strong></p>
+					<p class="muted">Best viewing time: <strong id="aw-time">10 PM – 1 AM</strong></p>
+					<div class="forecast-bar" aria-hidden="true">
+						<div id="aw-bar" class="level moderate" role="img" aria-label="Aurora level"></div>
+					</div>
+					<small id="aw-updated" class="muted">Updated just now • Reykjavík region</small>
+				</div>
+
+				
+				<div class="aurora-locations card">
+					<h3>Top Viewing Spots</h3>
+					<ul>
+						<li>📍 Thingvellir National Park</li>
+						<li>📍 Jökulsárlón Glacier Lagoon</li>
+						<li>📍 Kirkjufell Mountain</li>
+						<li>📍 Vík í Mýrdal (South Coast)</li>
+						<li>📍 Akureyri (North Iceland)</li>
+					</ul>
+				</div>
+
+				
+				<div class="travel-checklist card">
+					<h3>Traveler Checklist</h3>
+					<ul>
+						<li>Warm layers & waterproof outer shell</li>
+						<li>Sturdy boots & thermal socks</li>
+						<li>Tripod & camera with manual mode</li>
+						<li>Power bank & spare batteries</li>
+						<li>Headlamp & hand warmers</li>
+					</ul>
+				</div>
+
+				
+				<div class="travel-gallery card">
+					<h3>Captured Moments</h3>
+					<div class="gallery-grid">
+						<img src="./pictures/packages/package-1.jpg" alt="Thingvellir aurora" tabindex="0" class="thumb">
+						<img src="./pictures/packages/package-2.png" alt="Jökulsárlón aurora" tabindex="0" class="thumb">
+						<img src="./pictures/packages/package-3.jpg" alt="Kirkjufell aurora" tabindex="0" class="thumb">
+						<img src="./pictures/packages/package-4.jpg" alt="Akureyri aurora" tabindex="0" class="thumb">
+						<img src="./pictures/packages/package-5.jpg" alt="Vik aurora" tabindex="0" class="thumb">
+						<img src="./pictures/packages/package-6.png" alt="Hella aurora" tabindex="0" class="thumb">
+					</div>
+				</div>
+
+			
+				<div class="subscribe card">
+					<h3>Aurora Alerts</h3>
+					<p class="muted">Get short email alerts when aurora activity is high.</p>
+					<form id="alertsSignup" style="display:flex;gap:8px;align-items:center;margin-top:8px;">
+						<input id="alertsEmail" type="email" placeholder="you@example.com" required style="flex:1;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--muted);">
+						<button class="btn primary" type="submit"
+  style="white-space:nowrap;padding:6px 5px;border-radius:8px;flex-shrink:0;font-size:0.9rem;">
+  Sign up
+</button>
+					</form>
+					<div id="alertsResult" class="muted" style="margin-top:8px;font-size:0.95rem;"></div>
+				</div>
+
+
+				<div class="did-you-know card">
+					<h3>Did You Know?</h3>
+					<ul class="facts-list">
+						<li>The Northern Lights are caused by solar particles colliding with gases in Earth's atmosphere — mainly oxygen and nitrogen.</li>
+						<li>In Icelandic, the aurora is called <em>Norðurljós</em>, meaning "northern lights."</li>
+						<li>Auroras can appear in many colors — green is the most common, but red, purple, and even pink hues can occur on strong nights.</li>
+						
+						<li>The aurora never makes the same shape twice — each display is a unique pattern created by constantly changing solar winds.</li>
+						<li>Some astronauts say the Northern Lights are even more breathtaking when seen from space, glowing like ribbons across Earth’s poles.</li>
+						<li>When the aurora dances, it feels as if the sky itself is alive — whispering stories of the stars to those who listen.</li>
+					</ul>
+				</div>
+
+			</aside>
+
+		</div>
+
+		<footer>
+			<p>&copy; 2025 Ad Astra Travel. All rights reserved.</p>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
